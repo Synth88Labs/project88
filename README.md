@@ -2,6 +2,7 @@
 
 Free multiplayer browser games for bored employees and students. A Synth88 Labs Game.
 
+- [Paper War](https://synth88labs.github.io/project88/paper-war/): a paper ball fight for up to 20 people in one room
 - [Hover Rush](https://synth88labs.github.io/project88/hover-rush/): hovercraft racing for up to five
 - [Office Brawl](https://synth88labs.github.io/project88/office-brawl/): a two-player office fight
 - [Boss Is Coming](https://synth88labs.github.io/project88/boss-is-coming/): slack off until the door opens, up to eight
