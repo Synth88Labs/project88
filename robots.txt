@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://synth88labs.github.io/project88/sitemap.xml

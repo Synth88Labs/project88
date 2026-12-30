@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Play LBDN: Hover Rush and Space Race</title>
+<meta name="description" content="Hop into a multiplayer race in your browser. No download and no account.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="../assets/index-BIV6EBqj.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/widgets-CdjCYBCy.js">
+  <link rel="modulepreload" crossorigin href="../assets/live-CSTmR6uL.js">
+  <link rel="modulepreload" crossorigin href="../assets/sparks-B4P3fYyC.js">
+  <link rel="stylesheet" crossorigin href="../assets/widgets-C0BvF_mV.css">
+  <link rel="stylesheet" crossorigin href="../assets/sparks-D6dKCEEp.css">
+</head>
+<body>
+<div id="tags"></div>
+<div id="hud">
+  <ul id="scores"></ul>
+  <div id="top"><div id="banner"></div><div id="place"></div><div id="time"></div><div id="dots"></div></div>
+  <div id="count" role="status"></div>
+  <div id="dead"></div>
+  <div id="boost"><div id="bars"><div>Health<div class="bar"><div id="life"></div></div></div><div>Boost<div class="bar"><div id="energy"></div></div></div></div></div>
+</div>
+<div id="actions"><button type="button" class="quiet" id="boss" title="Hide the game (B)">Boss key</button><button type="button" class="quiet" id="restart">Restart</button><button type="button" class="quiet" id="quit">Leave</button></div>
+<div id="again" hidden>Restart with a race of<div class="pair" id="againlengths"></div></div>
+<div id="toast" role="status"></div>
+<form id="menu" class="panel">
+  <div><a id="home" href="../">LBDN</a><h1 id="gamename"></h1><a id="about" href="../" style="color:#fff">About this game</a></div>
+  <div class="pair pick" id="games" role="group" aria-label="Game"></div>
+  <p id="how"></p>
+  <p id="status" role="alert"></p>
+  <input id="name" maxlength="14" placeholder="Your name" aria-label="Your name" autocomplete="off">
+  <button type="button" id="hop">Hop in and race</button>
+  <button type="button" class="quiet" id="create">Create a private room</button>
+  <div class="pair">
+    <input id="roomcode" maxlength="4" placeholder="Room code" aria-label="Room code" autocomplete="off" autocapitalize="characters" spellcheck="false">
+    <button class="quiet" id="enter">Join room</button>
+  </div>
+</form>
+<section id="lobby" class="panel" aria-label="Room">
+  <h2 id="titlename"></h2>
+  <label id="titlebox">Room name<input id="title" maxlength="24" autocomplete="off"></label>
+  <div>Room code<div id="code"></div></div>
+  <div id="winners" hidden></div>
+  <div id="after" hidden><h2>Rate this game</h2><div id="rate"></div><h2>Share your result</h2><div id="share"></div></div>
+  <h2 id="roomtitle"></h2>
+  <ul id="people"></ul>
+  <p id="waiting"></p>
+  <div id="rivals">
+    <div class="pair pick" id="roomgame" role="group" aria-label="Game"></div>
+    <label>Landscape<select id="land"></select></label>
+    <label class="check"><input type="checkbox" id="open">Anyone can hop in</label>
+    <div>Race length</div>
+    <div class="pair" id="lengths" role="group" aria-label="Race length"></div>
+    <div class="count"><span>Computer opponents</span><button type="button" class="quiet" id="fewer" aria-label="Fewer opponents">&minus;</button><b id="botcount"></b><button type="button" class="quiet" id="more" aria-label="More opponents">+</button></div>
+    <div class="pair" id="levels" role="group" aria-label="Difficulty"></div>
+  </div>
+  <button type="button" id="start">Start race</button>
+  <div class="pair">
+    <button type="button" class="quiet" id="copy">Copy link</button>
+    <button type="button" class="quiet" id="leave">Leave</button>
+  </div>
+</section>
+</body>
+</html>

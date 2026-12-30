@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Play Office Brawl on LBDN</title>
+<meta name="description" content="A two-player office fight in your browser. No download and no account.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="../assets/index-Csyk2bL7.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/widgets-CdjCYBCy.js">
+  <link rel="modulepreload" crossorigin href="../assets/live-CSTmR6uL.js">
+  <link rel="modulepreload" crossorigin href="../assets/sparks-B4P3fYyC.js">
+  <link rel="stylesheet" crossorigin href="../assets/widgets-C0BvF_mV.css">
+  <link rel="stylesheet" crossorigin href="../assets/sparks-D6dKCEEp.css">
+  <link rel="stylesheet" crossorigin href="../assets/index-BaNQ6-RE.css">
+</head>
+<body>
+<div id="hud">
+  <div id="topbar">
+    <div class="side" id="s0"><div class="who"><b></b><span></span></div><div class="hp"><i></i><u></u></div><div class="sp"><u></u></div><div class="pips"></div></div>
+    <div id="clock">60</div>
+    <div class="side" id="s1"><div class="who"><b></b><span></span></div><div class="hp"><i></i><u></u></div><div class="sp"><u></u></div><div class="pips"></div></div>
+  </div>
+  <div id="shouts"></div>
+  <div id="big" role="status"><strong></strong><p></p><p lang="hi"></p></div>
+  <div id="hits0" class="hits"></div><div id="hits1" class="hits"></div>
+</div>
+<div id="pads">
+  <div><button type="button" data-k="1" aria-label="Move left">&#9664;</button><button type="button" data-k="2" aria-label="Move right">&#9654;</button><button type="button" data-k="4">Jump</button><button type="button" data-k="8">Block</button></div>
+  <div><button type="button" data-k="16">Punch</button><button type="button" data-k="32">Kick</button><button type="button" data-k="64" id="padspecial">Special</button></div>
+</div>
+<div id="actions"><button type="button" class="quiet" id="boss" title="Hide the game (B)">Boss key</button><button type="button" class="quiet" id="quit">Leave</button></div>
+<div id="toast" role="status"></div>
+<form id="menu" class="panel">
+  <div><a id="home" href="../">LBDN</a><h1>Office Brawl</h1><a href="../office-brawl/" style="color:#fff">About this game</a></div>
+  <p>Settle it like professionals. Two employees, three rounds, one promotion.</p>
+  <p id="status" role="alert"></p>
+  <input id="name" maxlength="14" placeholder="Your name" aria-label="Your name" autocomplete="off">
+  <button type="button" id="hop">Find an opponent</button>
+  <button type="button" class="quiet" id="create">Create a private room</button>
+  <div class="pair">
+    <input id="roomcode" maxlength="4" placeholder="Room code" aria-label="Room code" autocomplete="off" autocapitalize="characters" spellcheck="false">
+    <button class="quiet" id="enter">Join room</button>
+  </div>
+</form>
+<section id="lobby" aria-label="Room">
+  <header><div><h2 id="titlename"></h2><p id="waiting"></p></div><div id="codebox">Room code<div id="code"></div></div></header>
+  <div id="result" hidden><h2 id="verdict"></h2><p id="line"></p><p id="linehi" lang="hi"></p></div>
+  <div id="cast" role="group" aria-label="Choose your character"></div>
+  <div id="sheetbox"></div>
+  <div id="arenas" class="pair pick" role="group" aria-label="Scene"></div>
+  <div id="options">
+    <div class="pair" id="levels" role="group" aria-label="Computer opponent"></div>
+    <label class="check"><input type="checkbox" id="open">Anyone can join</label>
+  </div>
+  <div class="pair">
+    <button type="button" id="start">Fight</button>
+    <button type="button" class="quiet" id="copy">Copy link</button>
+    <button type="button" class="quiet" id="leave">Leave</button>
+  </div>
+  <div id="after" hidden><h2>Rate this game</h2><div id="rate"></div><h2>Share your result</h2><div id="share"></div></div>
+</section>
+</body>
+</html>
