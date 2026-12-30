@@ -3,16 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Play LBDN: Hover Rush and Space Race</title>
+<title>Play Hover Rush on LBDN</title>
 <meta name="description" content="Hop into a multiplayer race in your browser. No download and no account.">
 <meta name="robots" content="noindex, follow">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="../assets/index-BeTSRRvo.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/widgets-CdjCYBCy.js">
-  <link rel="modulepreload" crossorigin href="../assets/live-CSTmR6uL.js">
-  <link rel="modulepreload" crossorigin href="../assets/sparks-XpeJ70Yk.js">
+  <script type="module" crossorigin src="../assets/index-Cxp8sS8y.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/widgets-Bxgyvt2-.js">
+  <link rel="modulepreload" crossorigin href="../assets/live-p4_cbRlU.js">
+  <link rel="modulepreload" crossorigin href="../assets/sound-CYnqAp1S.js">
+  <link rel="modulepreload" crossorigin href="../assets/sparks-5WyT9qrS.js">
   <link rel="stylesheet" crossorigin href="../assets/widgets-C0BvF_mV.css">
-  <link rel="stylesheet" crossorigin href="../assets/sparks-wFPqr1Xy.css">
+  <link rel="stylesheet" crossorigin href="../assets/sound-D54l8L2C.css">
+  <link rel="stylesheet" crossorigin href="../assets/sparks-CFeReZMy.css">
 </head>
 <body>
 <div id="tags"></div>
@@ -24,26 +26,14 @@
   <div id="boost"><div id="bars"><div>Health<div class="bar"><div id="life"></div></div></div><div>Boost<div class="bar"><div id="energy"></div></div></div></div></div>
 </div>
 <div id="pads">
-  <div class="cross"><button type="button" data-k="4" class="up" aria-label="Fly up">&#9650;</button><button type="button" data-k="1" class="left" aria-label="Left">&#9664;</button><button type="button" data-k="2" class="right" aria-label="Right">&#9654;</button><button type="button" data-k="8" class="low" aria-label="Fly down">&#9660;</button></div>
-  <div class="side"><button type="button" data-k="8" class="brake">Brake</button><button type="button" data-k="16" class="shoot">Shoot</button><button type="button" data-k="32" class="go">Boost</button></div>
+  <div class="cross"><button type="button" data-k="1" class="left" aria-label="Left">&#9664;</button><button type="button" data-k="2" class="right" aria-label="Right">&#9654;</button></div>
+  <div class="side"><button type="button" data-k="8" class="brake">Brake</button><button type="button" data-k="32" class="go">Boost</button></div>
 </div>
 <div id="actions"><button type="button" class="quiet" id="boss" title="Hide the game (B)">Boss key</button><button type="button" class="quiet" id="restart">Restart</button><button type="button" class="quiet" id="quit">Leave</button></div>
 <div id="again" hidden>Restart with a race of<div class="pair" id="againlengths"></div></div>
 <div id="toast" role="status"></div>
-<form id="menu" class="panel">
-  <div><a id="home" href="../">LBDN</a><h1 id="gamename"></h1><a id="about" href="../" style="color:#fff">About this game</a></div>
-  <div class="pair pick" id="games" role="group" aria-label="Game"></div>
-  <p id="how"></p>
-  <p id="status" role="alert"></p>
-  <input id="name" maxlength="14" placeholder="Your name" aria-label="Your name" autocomplete="off">
-  <button type="button" id="hop">Hop in and race</button>
-  <button type="button" class="quiet" id="create">Create a private room</button>
-  <div class="pair">
-    <input id="roomcode" maxlength="4" placeholder="Room code" aria-label="Room code" autocomplete="off" autocapitalize="characters" spellcheck="false">
-    <button class="quiet" id="enter">Join room</button>
-  </div>
-</form>
-<section id="lobby" class="panel" aria-label="Room">
+<form id="menu"></form>
+<section id="lobby" class="panel card" aria-label="Room">
   <h2 id="titlename"></h2>
   <label id="titlebox">Room name<input id="title" maxlength="24" autocomplete="off"></label>
   <div>Room code<div id="code"></div></div>
@@ -53,7 +43,6 @@
   <ul id="people"></ul>
   <p id="waiting"></p>
   <div id="rivals">
-    <div class="pair pick" id="roomgame" role="group" aria-label="Game"></div>
     <label>Landscape<select id="land"></select></label>
     <label class="check"><input type="checkbox" id="open">Anyone can hop in</label>
     <div>Race length</div>
